@@ -6,7 +6,7 @@
 
 <p align="center"><a href="../../releases/latest"><b>Baixar para Windows</b></a> · <a href="https://franciellyleao.github.io/karmo/">Site</a> · <a href="https://franciellyleao.github.io/karmo/privacidade.html">Privacidade</a></p>
 
-![Tela Hoje do Karmo](assets/app-hoje.png)
+![Karmo em uso: tela Hoje, lembrete pelo chat, tela Tempo e projetos](assets/karmo-demo.gif)
 
 ## O que ele faz
 

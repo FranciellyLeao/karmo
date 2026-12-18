@@ -31,7 +31,7 @@ nav a:hover{color:var(--ink)}
 .btn:hover{transform:translateY(-1px);background:#b97df9}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--lilac-ink);outline-offset:3px}
 .note{font-size:14px!important;margin:16px 0 0!important}
-.shot{border-radius:16px;border:1px solid var(--line);box-shadow:0 24px 64px #1d163114}
+.shot{width:100%;border-radius:16px;border:1px solid var(--line);box-shadow:0 24px 64px #1d163114}
 
 /* Features: white cards on ice, a small colored mark each. */
 #recursos{background:var(--ice);padding:88px 0}
