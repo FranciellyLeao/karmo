@@ -11,6 +11,7 @@
 ## O que ele faz
 
 - **Mede o tempo por cliente sozinho.** O Karmo lê o nome do arquivo aberto, como `Carrossel_verao_v3.psd`, e soma o tempo no cliente certo. Funciona com Photoshop, Illustrator, InDesign, Figma, Canva e outros. Se o nome não basta, ele olha a pasta do arquivo e as palavras-chave do projeto.
+- **Gera o relatório para cobrar.** Escolha o cliente e o período, e o Karmo cria um PDF com as horas por tarefa, por dia e o valor pela sua hora, mais uma planilha CSV para o Excel.
 - **Controla as rodadas de ajuste.** Se você volta a mexer numa peça já enviada, ele pergunta se é ajuste. Também avisa quando o job passa das rodadas combinadas, com o tempo e o custo extra.
 - **Separa criar de responder.** Mostra quanto do dia foi criação, comunicação, referências ou ajustes, e quando você teve foco de verdade.
 - **Retoma de onde você parou.** Ao voltar para um cliente, ele oferece reabrir os arquivos da última vez.
